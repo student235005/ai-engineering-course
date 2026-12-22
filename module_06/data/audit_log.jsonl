@@ -1,0 +1,10 @@
+{"timestamp": "2026-12-22T15:04:17.789809+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": true}
+{"timestamp": "2026-12-22T15:19:42.337511+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": true}
+{"timestamp": "2026-12-22T15:20:08.462981+00:00", "action": "create_incident", "params": {"equipment_id": " дробление насос 101", "priority": "high", "role": "engineer"}, "ok": false}
+{"timestamp": "2026-12-22T15:20:32.791873+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": true}
+{"timestamp": "2026-12-22T15:20:51.132989+00:00", "action": "create_incident", "params": {"equipment_id": "SEP-04", "priority": "critical", "role": "admin"}, "ok": true}
+{"timestamp": "2026-12-22T15:21:10.470115+00:00", "action": "create_incident", "params": {"equipment_id": "PUMP-07", "priority": "high", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-22T15:21:57.664839+00:00", "action": "create_incident", "params": {"equipment_id": "CONV-09", "priority": "low", "role": "viewer"}, "ok": false}
+{"timestamp": "2026-12-22T15:23:05.873382+00:00", "action": "create_incident", "params": {"equipment_id": "CONV-09", "priority": "low", "role": "viewer"}, "ok": false}
+{"timestamp": "2026-12-22T15:23:28.072036+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-07"}, "ok": true}
+{"timestamp": "2026-12-22T15:23:46.537290+00:00", "action": "create_incident", "params": {"equipment_id": "CONV-99", "priority": "high", "role": "engineer"}, "ok": false}
